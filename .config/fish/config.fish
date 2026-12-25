@@ -53,11 +53,6 @@ if type -q fzf
 
     fzf --fish | source
 end
-
-# 起動時に herdr へアタッチ（herdr 内・VSCode 内では除く）
-if type -q herdr; and test -z "$HERDR_ENV"; and test "$TERM_PROGRAM" != vscode
-    exec herdr
-end
 end
 
 # Added by `nodenv init` on Fri Jun  5 11:36:48 JST 2026
